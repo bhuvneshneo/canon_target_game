@@ -1,0 +1,7 @@
+{
+  "gravity": 0.35,
+  "minSpeed": 2,
+  "maxSpeed": 20,
+  "baseSpeed": 40,
+  "powerMultiplier": 1
+}
